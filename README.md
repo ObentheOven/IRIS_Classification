@@ -38,6 +38,10 @@ A machine learning classification project with a Tkinter desktop GUI that predic
 * **Macro Avg:** Precision `0.94`, Recall `0.94`, F1-score `0.94`
 * **Weighted Avg:** Precision `0.94`, Recall `0.93`, F1-score `0.93`
 
+| Confusion Matrix | Desktop GUI Preview |
+| :---: | :---: |
+| ![Confusion Matrix](Matrix) | ![Tkinter GUI](Result) |
+
 ### Classification Report
 
 ```text
