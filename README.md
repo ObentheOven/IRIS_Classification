@@ -40,9 +40,8 @@ A machine learning classification project with a Tkinter desktop GUI that predic
 
 | Confusion Matrix | Desktop GUI Preview |
 | :---: | :---: |
-| ![Confusion Matrix](<img width="497" height="661" alt="Result" src="https://github.com/user-attachments/assets/746ec9e1-4660-4d6a-90cd-f13cdee6272f" />
-) | ![Tkinter GUI](<img width="511" height="418" alt="Matrix" src="https://github.com/user-attachments/assets/ff5e5515-b711-4abc-8f5e-7404abf58b86" />
-) |
+| ![Confusion Matrix](<img width="497" height="661" alt="Result" src="https://github.com/user-attachments/assets/746ec9e1-4660-4d6a-90cd-f13cdee6272f" /> |
+| ![Tkinter GUI](<img width="511" height="418" alt="Matrix" src="https://github.com/user-attachments/assets/ff5e5515-b711-4abc-8f5e-7404abf58b86" /> |
 
 ### Classification Report
 
