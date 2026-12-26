@@ -40,7 +40,7 @@ A machine learning classification project with a Tkinter desktop GUI that predic
 
 | Confusion Matrix | Desktop GUI Preview |
 | :---: | :---: |
-| ![Confusion Matrix](Matrix) | ![Tkinter GUI](Result) |
+| ![Confusion Matrix](Matrix.jpeg) | ![Tkinter GUI](Result.jpeg) |
 
 ### Classification Report
 
